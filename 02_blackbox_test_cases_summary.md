@@ -3,7 +3,7 @@
 - **Sumber Terverifikasi:** Ekstraksi langsung dari Bab 4 naskah Skripsi *Edutopia Nexus* (Universitas Bunda Mulia, 2026).
 - **Lingkup Pengujian:** *Black-Box Alpha Testing* pada *local server* (`Laragon`, PHP 8.1+, Laravel 10, Vue.js 3, Inertia.js, MySQL 3NF) mencakup **`22` modul**, **`3` peran pengguna** (*Siswa*, *Guru*, *Admin*), dan **`70` skenario unik** (`72` baris tabel asli pada naskah, setelah dedup `2` baris berulang).
 - **Hasil Eksekusi Lokal:** `70/70` skenario berstatus **`Lulus`** pada lingkungan *local server* (catatan jujur: pengujian *Alpha* lokal, bukan pengujian beban produksi).
-- **Berkas CSV Siap Impor (Excel/TestRail/Jira):** [`02_blackbox_test_cases_70.csv`](02_blackbox_test_cases_70.csv)
+- **Berkas CSV Siap Impor (Excel/Google Sheets):** [`02_blackbox_test_cases_70.csv`](02_blackbox_test_cases_70.csv)
 
 ## Ringkasan Cakupan Per Peran
 

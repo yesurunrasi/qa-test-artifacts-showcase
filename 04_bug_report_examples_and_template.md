@@ -1,11 +1,11 @@
 # Templat & Contoh Dokumentasi Bug Report - Edutopia Nexus
 
-- **Tujuan:** Menunjukkan standar pelaporan cacat (*Defect Reporting*) yang ringkas, terukur, mudah direproduksi oleh tim developer, serta siap dipindahkan ke **Jira**, **Trello**, atau **GitHub Issues**.
+- **Tujuan:** Menunjukkan standar pelaporan cacat (*Defect Reporting*) yang ringkas, terukur, mudah direproduksi oleh tim developer, serta siap dipindahkan ke **Trello** atau **GitHub Issues**.
 - **Catatan Kejujuran Penting:** Pada pengujian *Alpha* lokal akhir di Skripsi *Edutopia Nexus*, `70/70` skenario fungsional lulus. Oleh karena itu, 4 contoh di bawah diberi label tegas **`[CONTOH TEMPLAT DOKUMENTASI - SKENARIO BATAS / EDGE CASE NON-PRODUKSI]`** untuk mendemonstrasikan format penulisan *Bug Report* yang tepat bagi rekruter QA tanpa mengarang insiden produksi.
 
 ---
 
-## 1. Templat Baku Bug Report (Siap Jira / Trello / GitHub Issues)
+## 1. Templat Baku Bug Report (Siap Trello / GitHub Issues)
 
 ```markdown
 ### [BUG-XXX] <Judul Singkat: Modul - Perilaku Salah - Kondisi Pemicu>
